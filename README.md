@@ -22,7 +22,7 @@ The goal of this project is to practice the core Flutter topics on a real app:
 
 ## Download
 
-[⬇️ Download the release APK](https://github.com/YOUR_USERNAME/fresh_basket/releases/latest)
+[⬇️ Download the release APK](https://github.com/MariamAlamir150/fresh_basket/releases/latest)
 
 ## What the app does
 
