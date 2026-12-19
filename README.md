@@ -14,11 +14,11 @@ The goal of this project is to practice the core Flutter topics on a real app:
 
 | Onboarding | Login | Home |
 |:---:|:---:|:---:|
-| ![Onboarding](screenshots/onboarding.png) | ![Login](screenshots/login.png) | ![Home](screenshots/home.png) |
+| ![Onboarding](screenshots/onboarding.jpg) | ![Login](screenshots/login.jpg) | ![Home](screenshots/home.jpg) |
 
 | Details | Cart | Favorites |
 |:---:|:---:|:---:|
-| ![Details](screenshots/details.png) | ![Cart](screenshots/cart.png) | ![Favorites](screenshots/favorites.png) |
+| ![Details](screenshots/details.jpg) | ![Cart](screenshots/cart.jpg) | ![Favorites](screenshots/favorites.jpg) |
 
 ## Download
 
