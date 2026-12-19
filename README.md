@@ -22,7 +22,7 @@ The goal of this project is to practice the core Flutter topics on a real app:
 
 ## Download
 
-[⬇️ Download the release APK](https://github.com/MariamAlamir1509/fresh_basket/releases/latest)
+[⬇️ Download the release APK](https://github.com/MariamAlamir1509/fresh-basket-app/releases/latest)
 
 ## What the app does
 
@@ -75,6 +75,8 @@ The screens never touch Dio or `shared_preferences` directly. They only talk to 
 No API key is needed. The API is public.
 
 ```bash
+git clone https://github.com/MariamAlamir1509/fresh-basket-app.git
+cd fresh-basket-app
 flutter pub get
 flutter run
 ```
